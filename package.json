@@ -1,0 +1,15 @@
+{
+  "name": "deriv-serious-bot",
+  "version": "1.0.0",
+  "description": "Deriv trading bot — RSI + MACD + EMA confluence on real forex pairs",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "ws": "^8.16.0"
+  }
+}
